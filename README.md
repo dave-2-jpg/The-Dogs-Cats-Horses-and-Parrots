@@ -101,16 +101,6 @@ Animal Manager/
 └── animalTypes.py       # Dog, Cat, Horse and Parrot subclasses
 ```
 
-## Known Issues
-
-- Treats spent and money earned while interacting with an animal (feeding, selling) aren't saved back to the game state.
-- Simulating a day only affects the last animal in your list.
-- `add_money()` subtracts money instead of adding it.
-- The doctor visit boosts hygiene twice instead of boosting two different stats.
-- Weight is chosen once per animal type, so all animals of the same type weigh the same.
-- Stats aren't capped, so they can go above 100 or below 0.
-- The welcome message says "CARS" instead of "CATS".
-
 ## Future Ideas
 
 - Save and load your game

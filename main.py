@@ -9,7 +9,7 @@ def clear_screen():
         _ = os.system('clear')
 
 #functions
-def type_write(text: str, delay=0):
+def type_write(text: str, delay=0.05):
     for char in text:
         sys.stdout.write(char)
         sys.stdout.flush()
